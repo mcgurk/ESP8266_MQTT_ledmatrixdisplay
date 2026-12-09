@@ -52,10 +52,12 @@ time:
           id: timesynced
           value: "true"
 
+
 spi:
   clk_pin: 18  # ESP32, CLK of MAX7219
   mosi_pin: 23 # ESP32, MOSI of MAX7219
-
+  interface: software
+  
 display:
   - platform: max7219digit
     id: matrix_display
